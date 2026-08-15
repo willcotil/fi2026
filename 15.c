@@ -1,6 +1,6 @@
 #include <stdio.h>
-//13 companheiro => Fatorial
 
+//Programa que calcula o fatorial de um numero
 int main(){
   int n = 0;
   int atual = 0;
@@ -22,6 +22,3 @@ int main(){
     }
   return 0;
 }
-
-//5×4×3×2×1 = 5x4 = 20x3 = 60x2 = 120x1 = 120;
-//6x5x4x3x2x1 = 720
